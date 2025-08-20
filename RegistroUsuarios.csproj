@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+	
+   <!-- <ItemGroup>
+    <Compile Remove="CopiaRegistroUsuarios\**" />
+    <Compile Remove="COPIARESGISTROUSUARIOS1.0\**" />
+    <EmbeddedResource Remove="CopiaRegistroUsuarios\**" />
+    <EmbeddedResource Remove="COPIARESGISTROUSUARIOS1.0\**" />
+    <None Remove="CopiaRegistroUsuarios\**" />
+    <None Remove="COPIARESGISTROUSUARIOS1.0\**" />
+  </ItemGroup>-->
+
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.105.0" />
+    <PackageReference Include="Dapper" Version="2.1.66" />
+    <PackageReference Include="DocumentFormat.OpenXml" Version="3.3.0" />
+    <PackageReference Include="ExcelDataReader" Version="3.7.0" />
+    <PackageReference Include="ExcelDataReader.DataSet" Version="3.7.0" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="9.0.8" />
+    <PackageReference Include="QuestPDF" Version="2025.7.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Forms\FrmInicio.cs">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+  </ItemGroup>
+
+</Project>
