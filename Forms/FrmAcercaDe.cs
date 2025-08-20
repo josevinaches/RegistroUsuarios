@@ -9,7 +9,7 @@ namespace RegistroUsuarios.Forms
     public class FrmAcercaDe : Form
     {
         // PERSONALIZA ESTO:
-        private const string WebUrl = "https://github.com/josevinaches/RegistroUsuarios_csAvanzado";
+        private const string WebUrl = "https://github.com/josevinaches/RegistroUsuarios";
         private const string Email = "josevinaches@hotmail.es";
 
         public FrmAcercaDe()
